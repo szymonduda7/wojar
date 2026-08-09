@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Usługi - Wojar Dach | Dekarstwo i ciesielstwo, świętokrzyskie</title>
+  <meta name="description" content="Pełna oferta Wojar Dach: wymiana i montaż pokryć dachowych, więźby, rynny, obróbki blacharskie, okna dachowe, docieplenia, mycie i naprawa dachów." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800;900&family=IBM+Plex+Mono:wght@500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap&subset=latin,latin-ext" rel="stylesheet" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            ink: '#17120F',
+            red: '#D0201B',
+            'red-deep': '#A81410',
+            gold: '#E0A02A',
+            white: '#FFFFFF',
+            cloud: '#F5F2EC',
+            line: '#E7E2DA',
+            muted: '#6B6560',
+          },
+          fontFamily: {
+            display: ['Archivo', 'system-ui', 'sans-serif'],
+            sans: ['"IBM Plex Sans"', 'system-ui', 'sans-serif'],
+            mono: ['"IBM Plex Mono"', 'ui-monospace', 'monospace'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    html { scroll-behavior: smooth; }
+    body { -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+
+    .eyebrow {
+      font-family: '"IBM Plex Mono"', monospace; font-weight: 600;
+      letter-spacing: 0.26em; text-transform: uppercase; font-size: 0.72rem;
+    }
+    .h-display { font-family: 'Archivo', sans-serif; font-weight: 900; letter-spacing: -0.035em; line-height: 0.94; }
+
+    .btn { transition: transform .28s cubic-bezier(.34,1.56,.64,1), box-shadow .25s ease, background-color .2s ease, border-color .2s ease, color .2s ease; will-change: transform; }
+    .btn:hover { transform: translateY(-2px); }
+    .btn:active { transform: translateY(0) scale(.985); }
+    .btn-red { background: #D0201B; box-shadow: 0 6px 16px -8px rgba(208,32,27,.55); }
+    .btn-red:hover { background: #A81410; box-shadow: 0 10px 22px -10px rgba(208,32,27,.6); }
+
+    a:focus-visible, button:focus-visible { outline: 3px solid #D0201B; outline-offset: 3px; border-radius: 4px; }
+
+    .card { transition: transform .28s cubic-bezier(.34,1.4,.64,1), box-shadow .28s ease, border-color .28s ease; }
+    .card:hover { transform: translateY(-4px); box-shadow: 0 14px 30px -18px rgba(23,18,15,.35); }
+
+    .reveal { opacity: 0; transform: translateY(20px); transition: opacity .6s ease, transform .6s cubic-bezier(.22,1,.36,1); }
+    .reveal.in { opacity: 1; transform: none; }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .reveal { opacity: 1; transform: none; transition: none; }
+      .btn, .card { transition: none; }
+    }
+  </style>
+</head>
+
+<body class="bg-white text-ink font-sans antialiased selection:bg-red selection:text-white">
+
+  <!-- ===================== HEADER ===================== -->
+  <header class="fixed top-0 inset-x-0 z-50 border-b border-line bg-white/90 backdrop-blur-md">
+    <div class="mx-auto max-w-7xl px-5 sm:px-8 h-[84px] flex items-center justify-between gap-4">
+      <a href="index.html" class="flex items-center gap-2 shrink-0 font-display font-900 text-2xl tracking-tight text-ink">
+        WOJAR<span class="text-red">DACH</span>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-ink/70">
+        <a href="index.html#o-nas" class="hover:text-red transition-colors">O nas</a>
+        <a href="uslugi.html" class="text-red">Usługi</a>
+        <a href="index.html#realizacje" class="hover:text-red transition-colors">Realizacje</a>
+        <a href="index.html#opinie" class="hover:text-red transition-colors">Opinie</a>
+        <a href="index.html#kontakt" class="hover:text-red transition-colors">Kontakt</a>
+      </nav>
+
+      <a href="tel:795415754" class="btn btn-red hidden sm:inline-flex items-center gap-2 rounded-full px-5 py-2.5 text-sm font-bold text-white">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        <span class="font-mono tracking-tight">795 415 754</span>
+      </a>
+      <a href="tel:795415754" class="btn btn-red sm:hidden inline-flex items-center justify-center rounded-full w-11 h-11 text-white" aria-label="Zadzwoń 795 415 754">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+      </a>
+    </div>
+  </header>
+
+  <!-- ===================== PAGE HERO ===================== -->
+  <section class="bg-white pt-[84px]">
+    <div class="mx-auto max-w-7xl px-5 sm:px-8 pt-14 pb-12 sm:pt-20 sm:pb-16">
+      <p class="text-sm text-muted"><a href="index.html" class="hover:text-red transition-colors">Strona główna</a> / Usługi</p>
+      <p class="eyebrow text-red mt-6">Pełna oferta</p>
+      <h1 class="h-display mt-4 text-4xl sm:text-6xl text-ink max-w-3xl">Usługi dekarsko-ciesielskie</h1>
+      <p class="mt-6 text-lg text-ink/70 leading-relaxed max-w-2xl">
+        Kryjemy dachówką, blachodachówką, blachą trapezową i gontem. Budujemy więźby, montujemy rynny,
+        okna dachowe i wykonujemy obróbki blacharskie każdego rodzaju, dla firm i osób prywatnych.
+      </p>
+    </div>
+  </section>
+
+  <!-- ===================== USŁUGI ===================== -->
+  <section class="bg-white pb-20 sm:pb-28">
+    <div class="mx-auto max-w-7xl px-5 sm:px-8">
+
+      <div class="grid gap-5 lg:grid-cols-2">
+        <article class="card relative overflow-hidden rounded-3xl border border-line bg-white p-8 sm:p-10">
+          <span class="absolute left-0 top-0 h-full w-1.5 bg-red"></span>
+          <span class="inline-flex items-center justify-center w-14 h-14 rounded-2xl bg-red/10 text-red">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 22v-4a2 2 0 0 0-2-2h-2a2 2 0 0 0-2 2v4"/><path d="M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>
+          </span>
+          <span class="ml-3 align-middle eyebrow text-red">Specjalność</span>
+          <h3 class="font-display font-800 text-2xl sm:text-3xl text-ink mt-5">Kompleksowa budowa dachu</h3>
+          <p class="mt-3 text-ink/70 leading-relaxed max-w-md">Pełna realizacja konstrukcji dachowej dla nowych inwestycji, od postawienia więźby po ostatnią dachówkę.</p>
+        </article>
+
+        <article class="card relative overflow-hidden rounded-3xl border border-line bg-white p-8 sm:p-10">
+          <span class="absolute left-0 top-0 h-full w-1.5 bg-red"></span>
+          <span class="inline-flex items-center justify-center w-14 h-14 rounded-2xl bg-red/10 text-red">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 0 1 15-6.7L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-15 6.7L3 16"/><path d="M3 21v-5h5"/></svg>
+          </span>
+          <span class="ml-3 align-middle eyebrow text-red">Ratunek dla dachu</span>
+          <h3 class="font-display font-800 text-2xl sm:text-3xl text-ink mt-5">Wymiana pokryć dachowych</h3>
+          <p class="mt-3 text-ink/70 leading-relaxed max-w-md">Demontaż starego, zużytego poszycia i montaż nowego pokrycia, sprawnie i bez zbędnych przestojów.</p>
+        </article>
+      </div>
+
+      <div class="mt-5 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+        <article class="card rounded-2xl border border-line bg-white p-6 hover:border-red/40">
+          <span class="inline-flex items-center justify-center w-11 h-11 rounded-xl bg-red/10 text-red">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m12.83 2.18a2 2 0 0 0-1.66 0L2.6 8.72a1 1 0 0 0 0 1.53l8.6 4.4a2 2 0 0 0 1.66 0l8.6-4.4a1 1 0 0 0 0-1.53Z"/><path d="m6.08 10.5-3.5 1.8a1 1 0 0 0 0 1.53l8.6 4.4a2 2 0 0 0 1.66 0l8.6-4.4a1 1 0 0 0 0-1.53l-3.5-1.8"/></svg>
+          </span>
+          <h3 class="font-display font-700 text-lg text-ink mt-4">Montaż pokryć dachowych</h3>
+          <p class="mt-2 text-sm text-ink/60 leading-relaxed">Dachówka ceramiczna, blachodachówka, blacha trapezowa i gont, dobór materiału i fachowe ułożenie pod klucz.</p>
+        </article>
+
+        <article class="card rounded-2xl border border-line bg-white p-6 hover:border-red/40">
+          <span class="inline-flex items-center justify-center w-11 h-11 rounded-xl bg-red/10 text-red">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m15 12-8.5 8.5a2.12 2.12 0 1 1-3-3L12 9"/><path d="M17.64 15 22 10.64"/><path d="m20.91 11.7-1.25-1.25c-.6-.6-.93-1.4-.93-2.25v-.86L16.01 4.6a5.56 5.56 0 0 0-3.94-1.64H9l.92.82A6.18 6.18 0 0 1 12 8.4v1.56l2 2h2.47l2.26 1.91"/></svg>
+          </span>
+          <h3 class="font-display font-700 text-lg text-ink mt-4">Budowa więźb i wiązarów</h3>
+          <p class="mt-2 text-sm text-ink/60 leading-relaxed">Konstrukcje drewniane więźb i wiązarów wykonane solidnie i zgodnie ze sztuką ciesielską.</p>
+        </article>
+
+        <article class="card rounded-2xl border border-line bg-white p-6 hover:border-red/40">
+          <span class="inline-flex items-center justify-center w-11 h-11 rounded-xl bg-red/10 text-red">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 8.35V20a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V8.35A2 2 0 0 1 3.26 6.5l8-3.2a2 2 0 0 1 1.48 0l8 3.2A2 2 0 0 1 22 8.35Z"/><path d="M6 18h12"/><path d="M6 14h12"/><path d="M10 10v8"/><path d="M14 10v8"/></svg>
+          </span>
+          <h3 class="font-display font-700 text-lg text-ink mt-4">Konstrukcje drewniane</h3>
+          <p class="mt-2 text-sm text-ink/60 leading-relaxed">Domy jednorodzinne, przekładki, altany, tarasy, zadaszenia, garaże i wiaty, projekt i wykonanie w drewnie.</p>
+        </article>
+
+        <article class="card rounded-2xl border border-line bg-white p-6 hover:border-red/40">
+          <span class="inline-flex items-center justify-center w-11 h-11 rounded-xl bg-red/10 text-red">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21.3 15.3a2.4 2.4 0 0 1 0 3.4l-2.6 2.6a2.4 2.4 0 0 1-3.4 0L2.7 8.7a2.41 2.41 0 0 1 0-3.4l2.6-2.6a2.41 2.41 0 0 1 3.4 0Z"/><path d="m14.5 12.5 2-2"/><path d="m11.5 9.5 2-2"/><path d="m8.5 6.5 2-2"/><path d="m17.5 15.5 2-2"/></svg>
+          </span>
+          <h3 class="font-display font-700 text-lg text-ink mt-4">Obróbki blacharsko-dekarskie</h3>
+          <p class="mt-2 text-sm text-ink/60 leading-relaxed">Kominy, okna, narożniki, rzeźby i wszelkie detale wykończone szczelnie oraz estetycznie.</p>
+        </article>
+
+        <article class="card rounded-2xl border border-line bg-white p-6 hover:border-red/40">
+          <span class="inline-flex items-center justify-center w-11 h-11 rounded-xl bg-red/10 text-red">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 14.899A7 7 0 1 1 15.71 8h1.79a4.5 4.5 0 0 1 2.5 8.242"/><path d="M12 12v9"/><path d="m8 17 4 4 4-4"/></svg>
+          </span>
+          <h3 class="font-display font-700 text-lg text-ink mt-4">Montaż i wymiana rynien</h3>
+          <p class="mt-2 text-sm text-ink/60 leading-relaxed">Systemy rynnowe dobrane do wielkości połaci, montowane z zachowaniem właściwych spadków.</p>
+        </article>
+
+        <article class="card rounded-2xl border border-line bg-white p-6 hover:border-red/40">
+          <span class="inline-flex items-center justify-center w-11 h-11 rounded-xl bg-red/10 text-red">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 16.3c2.2 0 4-1.83 4-4.05 0-1.16-.57-2.26-1.71-3.19S7.29 6.75 7 5.3c-.29 1.45-1.14 2.84-2.29 3.76S3 11.1 3 12.25c0 2.22 1.8 4.05 4 4.05z"/><path d="M12.56 6.6A18.15 18.15 0 0 1 8 18h8.5a4.5 4.5 0 0 0 2.4-8.32A5 5 0 0 0 12.56 6.6z"/></svg>
+          </span>
+          <h3 class="font-display font-700 text-lg text-ink mt-4">Czyszczenie i naprawa rynien</h3>
+          <p class="mt-2 text-sm text-ink/60 leading-relaxed">Regularna konserwacja systemu rynnowego, chroniąca elewację i fundamenty przed wilgocią.</p>
+        </article>
+
+        <article class="card rounded-2xl border border-line bg-white p-6 hover:border-red/40">
+          <span class="inline-flex items-center justify-center w-11 h-11 rounded-xl bg-red/10 text-red">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+          </span>
+          <h3 class="font-display font-700 text-lg text-ink mt-4">Montaż okien dachowych</h3>
+          <p class="mt-2 text-sm text-ink/60 leading-relaxed">Fachowy montaż okien połaciowych wraz z pełną izolacją i obróbką wokół konstrukcji.</p>
+        </article>
+
+        <article class="card rounded-2xl border border-line bg-white p-6 hover:border-red/40">
+          <span class="inline-flex items-center justify-center w-11 h-11 rounded-xl bg-red/10 text-red">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/></svg>
+          </span>
+          <h3 class="font-display font-700 text-lg text-ink mt-4">Docieplanie i podbitki</h3>
+          <p class="mt-2 text-sm text-ink/60 leading-relaxed">Ocieplenie połaci dachowej i ścian szczytowych oraz montaż podbitki dachowej.</p>
+        </article>
+
+        <article class="card rounded-2xl border border-line bg-white p-6 hover:border-red/40">
+          <span class="inline-flex items-center justify-center w-11 h-11 rounded-xl bg-red/10 text-red">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9.5 2c-1.3 0-2.5 1.1-2.5 2.5 0 .8.4 1.5 1 2 .5.4 1 1.1 1 2C9 9.9 8.1 11 7 11s-2-1.1-2-2.5c0-.4.1-.8.2-1.1C4.4 8 3 9.9 3 12c0 3.9 3.1 7 7 7s7-3.1 7-7c0-3.3-2-5-3-6.5-.5-.8-.5-1.5-.5-2C13.5 2 12.3 2 12 2Z"/></svg>
+          </span>
+          <h3 class="font-display font-700 text-lg text-ink mt-4">Mycie dachów</h3>
+          <p class="mt-2 text-sm text-ink/60 leading-relaxed">Czyszczenie pokrycia z mchu, glonów i zabrudzeń bez uszkadzania powierzchni dachówki czy blachy.</p>
+        </article>
+
+        <article class="card rounded-2xl border border-line bg-white p-6 hover:border-red/40">
+          <span class="inline-flex items-center justify-center w-11 h-11 rounded-xl bg-red/10 text-red">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18.37 2.63 14 7l-1.59-1.59a2 2 0 0 0-2.82 0L8 7l9 9 1.59-1.59a2 2 0 0 0 0-2.82L17 10l4.37-4.37a2.12 2.12 0 1 0-3-3Z"/><path d="M9 8c-2 3-4 3.5-7 4l8 10c2-1 2-2 2-3"/><path d="M14.5 17.5 4.5 15"/></svg>
+          </span>
+          <h3 class="font-display font-700 text-lg text-ink mt-4">Malowanie i naprawa dachów</h3>
+          <p class="mt-2 text-sm text-ink/60 leading-relaxed">Odświeżenie koloru pokrycia oraz naprawa nieszczelności, ubytków i uszkodzeń powstałych z czasem.</p>
+        </article>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===================== CTA ===================== -->
+  <section class="bg-cloud py-20 sm:py-28 border-y border-line">
+    <div class="mx-auto max-w-7xl px-5 sm:px-8 text-center">
+      <p class="eyebrow text-red justify-center flex">Nie widzisz swojej usługi na liście?</p>
+      <h2 class="h-display mt-4 text-4xl sm:text-5xl text-ink max-w-2xl mx-auto">Zadzwoń, dobierzemy rozwiązanie razem</h2>
+      <p class="mt-5 text-ink/70 leading-relaxed max-w-xl mx-auto">
+        Każdy dach jest inny. Opisz nam swój przypadek, zaproponujemy materiał i zakres prac dopasowany do budynku i budżetu.
+      </p>
+      <a href="tel:795415754" class="btn btn-red mt-8 inline-flex items-center gap-2.5 rounded-full px-7 py-4 font-bold text-white text-lg">
+        <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        Zadzwoń: <span class="font-mono">795 415 754</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="bg-white border-t border-line py-12">
+    <div class="mx-auto max-w-7xl px-5 sm:px-8">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-8">
+        <div class="flex items-center gap-4">
+          <span class="font-display font-900 text-2xl tracking-tight text-ink">WOJAR<span class="text-red">DACH</span></span>
+          <div class="text-sm text-muted">
+            <p class="text-ink font-semibold">Wojar Dach</p>
+            <p>Dekarz · Żarczyce Duże i okolice</p>
+          </div>
+        </div>
+        <nav class="flex flex-wrap gap-x-6 gap-y-2 text-sm text-muted">
+          <a href="index.html#o-nas" class="hover:text-red transition-colors">O nas</a>
+          <a href="uslugi.html" class="hover:text-red transition-colors">Usługi</a>
+          <a href="index.html#realizacje" class="hover:text-red transition-colors">Realizacje</a>
+          <a href="index.html#opinie" class="hover:text-red transition-colors">Opinie</a>
+          <a href="index.html#kontakt" class="hover:text-red transition-colors">Kontakt</a>
+        </nav>
+        <a href="tel:795415754" class="font-mono text-lg font-semibold text-ink hover:text-red transition-colors">795 415 754</a>
+      </div>
+      <div class="mt-10 pt-6 border-t border-line flex flex-col sm:flex-row justify-between gap-2 text-xs text-muted">
+        <p>© <span data-year>2026</span> Wojar Dach · Sylwester Wojarski · Żarczyce Duże 80C, 28-366</p>
+        <p>Solidnie. Terminowo. Dobrze nie znaczy drogo.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.querySelector('[data-year]').textContent = new Date().getFullYear();
+    const io = new IntersectionObserver((entries) => {
+      for (const e of entries) if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+    }, { threshold: 0.12, rootMargin: '0px 0px -8% 0px' });
+    document.querySelectorAll('.reveal').forEach((el) => io.observe(el));
+  </script>
+</body>
+</html>
